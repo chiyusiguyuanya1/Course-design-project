@@ -1,0 +1,7 @@
+{
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "mp-html": "/components/mp-html/mp-html",
+    "uniad": "/node-modules/@dcloudio/uni-cli-shared/components/uniad"
+  }
+}

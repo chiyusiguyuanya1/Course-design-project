@@ -1,0 +1,7 @@
+{
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "uniad": "/node-modules/@dcloudio/uni-cli-shared/components/uniad",
+    "waves": "/components/xxley-waves/waves"
+  }
+}

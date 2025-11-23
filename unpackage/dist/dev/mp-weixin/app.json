@@ -1,0 +1,107 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/home/find",
+    "pages/home/square",
+    "pages/home/tool",
+    "pages/home/user",
+    "pages/user/userlist",
+    "pages/user/fanList",
+    "pages/user/followList",
+    "pages/user/useredit",
+    "pages/user/mailedit",
+    "pages/user/media",
+    "pages/user/scan",
+    "pages/user/inbox",
+    "pages/user/login",
+    "pages/user/foget",
+    "pages/user/register",
+    "pages/user/setup",
+    "pages/user/usermark",
+    "pages/user/agreement",
+    "pages/contents/comments",
+    "pages/contents/commentsadd",
+    "pages/contents/contentlist",
+    "pages/contents/imagetoday",
+    "pages/contents/info",
+    "pages/contents/alltag",
+    "pages/contents/randlist",
+    "pages/contents/allcategory",
+    "pages/contents/metas",
+    "pages/contents/recommend",
+    "pages/contents/search",
+    "pages/contents/userinfo",
+    "pages/contents/blackhouse",
+    "pages/chat/chat",
+    "pages/space/info",
+    "pages/space/post",
+    "pages/space/reply",
+    "pages/user/gywm",
+    "pages/home/liulan",
+    "pages/contents/siyue",
+    "pages/home/yhcz",
+    "pages/contents/xd",
+    "pages/contents/ydgd",
+    "pages/user/yhgz",
+    "pages/user/flgz",
+    "pages/manage/gggl",
+    "uni_modules/rt-uni-update/components/rt-uni-update/rt-uni-update",
+    "pages/manage/endException",
+    "pages/manage/space",
+    "pages/manage/jiqiren"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarBackgroundColor": "#0081ff",
+    "navigationBarTitleText": "开元研学",
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#000000",
+    "selectedColor": "#54b5db",
+    "borderStyle": "black",
+    "height": "60px",
+    "backgroundColor": "white",
+    "iconfontSrc": "/static/iconfont/iconfont.ttf",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/home/home",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home_cur.png"
+      },
+      {
+        "text": "工具",
+        "pagePath": "pages/home/find",
+        "iconPath": "static/tabbar/find.png",
+        "selectedIconPath": "static/tabbar/find_cur.png"
+      },
+      {
+        "text": "群聊",
+        "pagePath": "pages/home/square",
+        "iconPath": "static/tabbar/square.png",
+        "selectedIconPath": "static/tabbar/square_cur.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/home/user",
+        "iconPath": "static/tabbar/user.png",
+        "selectedIconPath": "static/tabbar/user_cur.png"
+      }
+    ]
+  },
+  "usingComponents": {
+    "article-item": "/pages/components/articleItem",
+    "comment-item": "/pages/components/commentItem",
+    "space-item": "/pages/components/spaceItem",
+    "uniad-plugin": "plugin://uni-ad/ad"
+  },
+  "plugins": {
+    "uni-ad": {
+      "version": "1.1.1",
+      "provider": "wxf72d316417b6767f"
+    }
+   
+  }
+}
